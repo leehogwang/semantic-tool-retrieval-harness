@@ -1,0 +1,4 @@
+Cosine similarity manual implementation validation
+passed: True
+max_abs_diff: 0.0000000000
+formula: cos(theta) = (A dot B) / (||A|| ||B||)

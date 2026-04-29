@@ -1,0 +1,25 @@
+[
+  {
+    "name": "weather",
+    "description": "Fetch current weather and forecast for a city.",
+    "parameters": {
+      "location": "City name",
+      "units": "metric or imperial"
+    }
+  },
+  {
+    "name": "calendar",
+    "description": "Create calendar events and list upcoming meetings.",
+    "parameters": {
+      "title": "Event title",
+      "start_time": "ISO timestamp"
+    }
+  },
+  {
+    "name": "email",
+    "description": "Search email inbox messages and summarize matches.",
+    "parameters": {
+      "query": "Search text"
+    }
+  }
+]

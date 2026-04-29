@@ -1,0 +1,22 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Generated caches and vector indexes can be rebuilt.
+cache/
+chroma_db/
+
+# Keep sample data and result examples small; ignore accidental large dumps.
+data/raw/*.parquet
+data/raw/*.zip
+data/raw/full_*.jsonl
+*.mp4
+*.zip
+lecture.txt
+
+# Local generated previews and temporary conversion outputs.
+*.log

@@ -1,0 +1,21 @@
+query,mode,number_of_tools_exposed,prompt_tokens_estimated,tool_schema_tokens,selected_tool,expected_tool,is_correct,token_reduction_rate_vs_full_mcp,notes
+교수님이 보낸 메일에서 시험 범위를 찾아서 정리해줘,A. No Tool Prompt,0,28,0,,email.search,False,1.0,MCP tool schema를 제공하지 않는 최소 입력 baseline이다. 토큰은 가장 적지만 tool 선택은 불가능하거나 불안정하다.
+교수님이 보낸 메일에서 시험 범위를 찾아서 정리해줘,B. Full MCP Tool Exposure,310,70120,70084,email.search,email.search,True,0.0,전체 MCP catalog의 full schema를 모두 LLM에게 노출하는 naive agent baseline이다.
+교수님이 보낸 메일에서 시험 범위를 찾아서 정리해줘,C. ChromaDB MCP Router,5,1272,1236,email.search,email.search,True,0.9823640203184749,ChromaDB ANN tool-use retrieval 결과로 관련 Top-k MCP full schema만 노출한다.
+교수님이 보낸 메일에서 시험 범위를 찾아서 정리해줘,D. Compressed MCP Card,5,255,219,email.search,email.search,True,0.9968751783573997,Top-k MCP tool을 name/function/core params 카드로 압축한 최대 감량 가능성 실험이다. 실제 호출 전 full inputSchema 재확인이 필요할 수 있다.
+내일 우산 챙겨야 하는지 알려줘,A. No Tool Prompt,0,20,0,,weather.forecast,False,1.0,MCP tool schema를 제공하지 않는 최소 입력 baseline이다. 토큰은 가장 적지만 tool 선택은 불가능하거나 불안정하다.
+내일 우산 챙겨야 하는지 알려줘,B. Full MCP Tool Exposure,310,70112,70084,weather.forecast,weather.forecast,True,0.0,전체 MCP catalog의 full schema를 모두 LLM에게 노출하는 naive agent baseline이다.
+내일 우산 챙겨야 하는지 알려줘,C. ChromaDB MCP Router,5,1120,1092,weather.forecast,weather.forecast,True,0.9844186975629244,ChromaDB ANN tool-use retrieval 결과로 관련 Top-k MCP full schema만 노출한다.
+내일 우산 챙겨야 하는지 알려줘,D. Compressed MCP Card,5,222,194,weather.forecast,weather.forecast,True,0.9972318931567833,Top-k MCP tool을 name/function/core params 카드로 압축한 최대 감량 가능성 실험이다. 실제 호출 전 full inputSchema 재확인이 필요할 수 있다.
+다음 주 월요일 오후 3시에 회의 잡아줘,A. No Tool Prompt,0,21,0,,calendar.create_event,False,1.0,MCP tool schema를 제공하지 않는 최소 입력 baseline이다. 토큰은 가장 적지만 tool 선택은 불가능하거나 불안정하다.
+다음 주 월요일 오후 3시에 회의 잡아줘,B. Full MCP Tool Exposure,310,70113,70084,calendar.create_event,calendar.create_event,True,0.0,전체 MCP catalog의 full schema를 모두 LLM에게 노출하는 naive agent baseline이다.
+다음 주 월요일 오후 3시에 회의 잡아줘,C. ChromaDB MCP Router,5,1091,1062,calendar.create_event,calendar.create_event,True,0.9848467553221848,ChromaDB ANN tool-use retrieval 결과로 관련 Top-k MCP full schema만 노출한다.
+다음 주 월요일 오후 3시에 회의 잡아줘,D. Compressed MCP Card,5,228,199,calendar.create_event,calendar.create_event,True,0.9971605501969065,Top-k MCP tool을 name/function/core params 카드로 압축한 최대 감량 가능성 실험이다. 실제 호출 전 full inputSchema 재확인이 필요할 수 있다.
+이 PDF에서 중요한 내용만 요약해줘,A. No Tool Prompt,0,15,0,,document.read,False,1.0,MCP tool schema를 제공하지 않는 최소 입력 baseline이다. 토큰은 가장 적지만 tool 선택은 불가능하거나 불안정하다.
+이 PDF에서 중요한 내용만 요약해줘,B. Full MCP Tool Exposure,310,70107,70084,document.read,document.read,True,0.0,전체 MCP catalog의 full schema를 모두 LLM에게 노출하는 naive agent baseline이다.
+이 PDF에서 중요한 내용만 요약해줘,C. ChromaDB MCP Router,5,1241,1218,document.read,document.read,True,0.9826208549740312,ChromaDB ANN tool-use retrieval 결과로 관련 Top-k MCP full schema만 노출한다.
+이 PDF에서 중요한 내용만 요약해줘,D. Compressed MCP Card,5,242,219,document.read,document.read,True,0.9968751783573997,Top-k MCP tool을 name/function/core params 카드로 압축한 최대 감량 가능성 실험이다. 실제 호출 전 full inputSchema 재확인이 필요할 수 있다.
+표 데이터에서 평균과 최댓값을 계산해줘,A. No Tool Prompt,0,20,0,,data_analysis.run_python,False,1.0,MCP tool schema를 제공하지 않는 최소 입력 baseline이다. 토큰은 가장 적지만 tool 선택은 불가능하거나 불안정하다.
+표 데이터에서 평균과 최댓값을 계산해줘,B. Full MCP Tool Exposure,310,70112,70084,data_analysis.run_python,data_analysis.run_python,True,0.0,전체 MCP catalog의 full schema를 모두 LLM에게 노출하는 naive agent baseline이다.
+표 데이터에서 평균과 최댓값을 계산해줘,C. ChromaDB MCP Router,5,1266,1238,data_analysis.run_python,data_analysis.run_python,True,0.9823354831345242,ChromaDB ANN tool-use retrieval 결과로 관련 Top-k MCP full schema만 노출한다.
+표 데이터에서 평균과 최댓값을 계산해줘,D. Compressed MCP Card,5,246,218,data_analysis.run_python,data_analysis.run_python,True,0.9968894469493751,Top-k MCP tool을 name/function/core params 카드로 압축한 최대 감량 가능성 실험이다. 실제 호출 전 full inputSchema 재확인이 필요할 수 있다.

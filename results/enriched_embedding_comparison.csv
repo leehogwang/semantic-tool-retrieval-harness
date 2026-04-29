@@ -1,0 +1,190 @@
+query,mode,rank,tool_name,distance,similarity,matched_query
+Create a temporary inbox address for testing signups.,enriched,1,Tools.tmail.get_email_id,0.5068607926368713,0.49313920736312866,"User query: I'm concerned about the security risks of sharing my personal email address with clients. Can you provide me with a new email ID that's specifically designed for business use, without revealing my personal email address?
+Tool name: Tools.tmail.get_email_id
+Candidate tools: Monitoring.newly_registered_domains.emailvalidation, Email.fast_email_verifier.emailverification, Tools.tmail.get_email_id, Tools.temporary_email.get_email
+Tool description: Temporary Disposable Email Address | Disposable email  is a service that allows to receive email at a temporary address that self-destructed after a certain time elapses.
+Get Email ID for Mailbox
+Category: Tools"
+Create a temporary inbox address for testing signups.,enriched,2,Tools.tmail.get_email_id,0.5260269641876221,0.47397303581237793,"User query: Can you please generate a unique email ID for a honeypot email address that I can use to track spammers?
+Tool name: Tools.tmail.get_email_id
+Candidate tools: Tools.viewdns.spam_database_lookup, Tools.tmail.get_email_id, Email.fast_email_verifier.emailverification, Email.fast_email_verifier.emailverifications
+Tool description: Temporary Disposable Email Address | Disposable email  is a service that allows to receive email at a temporary address that self-destructed after a certain time elapses.
+Get Email ID for Mailbox
+Category: Tools"
+Create a temporary inbox address for testing signups.,enriched,3,Tools.tmail.get_email_id,0.5353233814239502,0.4646766185760498,"User query: Can you provide me with an email ID that I can use to log in to a client's email account without sharing my personal email address?
+Tool name: Tools.tmail.get_email_id
+Candidate tools: Email.get_emails_from_url.get_emails, Other.urltest.logoutuser, Tools.tmail.get_email_id, Other.erictestpet.logoutuser
+Tool description: Temporary Disposable Email Address | Disposable email  is a service that allows to receive email at a temporary address that self-destructed after a certain time elapses.
+Get Email ID for Mailbox
+Category: Tools"
+Create a temporary inbox address for testing signups.,enriched,4,Tools.temporary_email.domains_list,0.5434775352478027,0.45652246475219727,"User query: I'm trying to minimize the amount of personal data I share online. Can you provide me with a list of temporary email domains that I can use for subscriptions, instead of using my personal email address?
+Tool name: Tools.temporary_email.domains_list
+Candidate tools: Tools.temporary_email.domains_list, Tools.temp_email.list_domains, Tools.temporary_email.get_email, Tools.tmail.get_messages
+Tool description: Temporary Email is a revolutionary service that has made the lives of many people easier. With the increase in the use of email as a primary mode of communication, the problem of spam or unsolicited email has become more prevalent. This unwanted email can be frustrating and time-consuming to sift through, which is why Temporary Email services have gained popularity.
+
+The fast and easy API for Temporary Email is one such service that enables you to receive email at a temporary address that sel...
+Get domains list
+Category: Tools"
+Create a temporary inbox address for testing signups.,enriched,5,Tools.temporary_email.domains_list,0.5651122331619263,0.43488776683807373,"User query: I'm trying to test a vulnerability in an application that involves email exploitation, can you give me a list of temporary email domains that I can use to avoid using my personal email account?
+Tool name: Tools.temporary_email.domains_list
+Candidate tools: Tools.temporary_email.domains_list, Tools.temp_email.list_domains, Tools.temporary_email.get_email, Tools.tmail.get_messages
+Tool description: Temporary Email is a revolutionary service that has made the lives of many people easier. With the increase in the use of email as a primary mode of communication, the problem of spam or unsolicited email has become more prevalent. This unwanted email can be frustrating and time-consuming to sift through, which is why Temporary Email services have gained popularity.
+
+The fast and easy API for Temporary Email is one such service that enables you to receive email at a temporary address that sel...
+Get domains list
+Category: Tools"
+Create a temporary inbox address for testing signups.,simple,1,Tools.temporary_email.domains_list,0.4924675226211548,0.5075324773788452,"I'm trying to minimize the amount of personal data I share online. Can you provide me with a list of temporary email domains that I can use for subscriptions, instead of using my personal email address?"
+Create a temporary inbox address for testing signups.,simple,2,Tools.tmail.get_email_id,0.5051604509353638,0.49483954906463623,Can you please generate a unique email ID for a honeypot email address that I can use to track spammers?
+Create a temporary inbox address for testing signups.,simple,3,Email.email_existence_validator.check_for_disposable_emails,0.5236412882804871,0.47635871171951294,I'd like to verify the legitimacy of the email address 'test@throwawaymail.com' to determine if it's a disposable email used for phishing attacks.
+Create a temporary inbox address for testing signups.,simple,4,Tools.temporary_email.domains_list,0.5303515791893005,0.46964842081069946,"I'm trying to test a vulnerability in an application that involves email exploitation, can you give me a list of temporary email domains that I can use to avoid using my personal email account?"
+Create a temporary inbox address for testing signups.,simple,5,Email.easy_email_validation.validate_email,0.5358797907829285,0.46412020921707153,I've got a list of email addresses that I suspect may be disposable. Can you validate them for me? Here's the list: disposableemail123@example.com
+Find online clips about vlogging advice with captions.,enriched,1,Data.youtube_v3_alternative.search,0.5899580717086792,0.4100419282913208,"User query: Can you find videos that are at least 4 minutes long, have subtitles, and are uploaded within the last month, featuring vlogging tips, product reviews, and behind-the-scenes footage, and are uploaded by channels with over 1 million subscribers, in the English language, and have a duration of more than 20 minutes?
+Tool name: Data.youtube_v3_alternative.search
+Candidate tools: Data.youtube_v3_alternative.search, Data.yt_api.search, Data.youtube_media_downloader.list_channel_videos_shorts_live, Social.youtube_v2.channel_search_continuation
+Tool description: Get data similar to YouTube Data API v3 from this API. Check latest version: [YT-API](https://rapidapi.com/ytjar/api/yt-api)
+Search videos, playlist, channel.
+Category: Data"
+Find online clips about vlogging advice with captions.,enriched,2,Data.youtube_v3_alternative.search,0.6159734725952148,0.38402652740478516,"User query: Can you find videos that are less than 4 minutes long, have 360-degree video format, VR180, and are uploaded by channels with more than 10,000 subscribers, in the Hindi language, and are related to cooking recipes, and have a upload date of today?
+Tool name: Data.youtube_v3_alternative.search
+Candidate tools: Data.fastytapi.channel_s_videos_streams_shorts_ids_w_pagination, Social.gwyo_twitch.get_channel_total_views, Data.youtube_media_downloader.search_for_channels, Data.youtube_v3_alternative.search
+Tool description: Get data similar to YouTube Data API v3 from this API. Check latest version: [YT-API](https://rapidapi.com/ytjar/api/yt-api)
+Search videos, playlist, channel.
+Category: Data"
+Find online clips about vlogging advice with captions.,enriched,3,Location.geocoding_places.get_geocoding_with_videos,0.6229711771011353,0.37702882289886475,"User query: I'm creating a virtual experience for a group of Spanish-speaking visitors and need to provide them with information about the area's history and culture. Can you please help me find videos in Spanish (lang=""es"") related to the location with latitude 37.422213 and longitude -122.084058.
+Tool name: Location.geocoding_places.get_geocoding_with_videos
+Candidate tools: Social.tokapi_mobile_version.v1_search_post, Video_Images.bing_video_search.video_search, Social.tokapi_mobile_version.v1_location_posts_location_id, Location.geocoding_places.get_geocoding_with_videos
+Tool description: Geocoding places Info with images & videos.
+Get complete readable place info in prefered language with related video on Youtube based on given latitude and longitude.
+Category: Location"
+Find online clips about vlogging advice with captions.,enriched,4,Location.geocoding_places.get_geocoding_with_videos,0.6257404088973999,0.3742595911026001,"User query: I'm creating a virtual experience for a group of Japanese-speaking visitors and need to provide them with information about the local shops and restaurants. Can you please help me find videos in Japanese (lang: ja) near the location with latitude 37.422213 and longitude -122.084058, using API version v3.
+Tool name: Location.geocoding_places.get_geocoding_with_videos
+Candidate tools: Video_Images.bing_video_search.video_search, Social.tokapi_mobile_version.v1_search_post, Video_Images.bing_video_search.video_details, Location.geocoding_places.get_geocoding_with_videos
+Tool description: Geocoding places Info with images & videos.
+Get complete readable place info in prefered language with related video on Youtube based on given latitude and longitude.
+Category: Location"
+Find online clips about vlogging advice with captions.,enriched,5,Social.youtube_v2.channel_details,0.6628485321998596,0.3371514678001404,"User query: I'm looking for the details of the YouTube channel 'UCj84_2N3H2V437L1p8X714tw', specifically its upload history, to determine the best time to post new content on my own channel. Can you help me with this?
+Tool name: Social.youtube_v2.channel_details
+Candidate tools: Data.youtube.channel_videos, Data.youtube_v3_lite.channels, Data.youtube.channel_details, Social.youtube_v2.channel_details
+Tool description: Youtube API for search, videos, channels, trending, recommendation
+This endpoint get all available details about a given channel ID
+Category: Social"
+Find online clips about vlogging advice with captions.,simple,1,Data.youtube_v3_alternative.search,0.4195054769515991,0.5804945230484009,"Can you find videos that are at least 4 minutes long, have subtitles, and are uploaded within the last month, featuring vlogging tips, product reviews, and behind-the-scenes footage, and are uploaded by channels with over 1 million subscribers, in the English language, and have a duration of more than 20 minutes?"
+Find online clips about vlogging advice with captions.,simple,2,Data.youtube_v3_alternative.search,0.5520175695419312,0.44798243045806885,"Can you find videos that are less than 4 minutes long, have 360-degree video format, VR180, and are uploaded by channels with more than 10,000 subscribers, in the Hindi language, and are related to cooking recipes, and have a upload date of today?"
+Find online clips about vlogging advice with captions.,simple,3,Data.youtube_media_downloader.search_for_videos_movies,0.5929070711135864,0.4070929288864136,"Can you search for YouTube videos that are over 20 minutes long, sorted by rating, and contain ""Travel vlogs"" in their title or description, to download for my app's video collection?"
+Find online clips about vlogging advice with captions.,simple,4,Social.youtube_v2.channel_details,0.5936980247497559,0.40630197525024414,"I'm looking for the details of the YouTube channel 'UCj84_2N3H2V437L1p8X714tw', specifically its upload history, to determine the best time to post new content on my own channel. Can you help me with this?"
+Find online clips about vlogging advice with captions.,simple,5,Data.youtube_media_downloader.search_for_videos_movies,0.6310806274414062,0.36891937255859375,"I'm looking for some funny cat videos to use in my next video project. Can you please search for videos on YouTube that are under 4 minutes long, have the keyword 'Funny cat videos' and are sorted by views? I'd also like to download them in high quality, so please make sure the duration is set to 'short'."
+Change this orange RGB value into another color format.,enriched,1,Tools.convexity.rgb_to_hsl,0.5114728212356567,0.48852717876434326,"User query: Can you convert the RGB color code (231, 176, 135) to HSL color code to understand the user's preference for warm or cool colors?
+Tool name: Tools.convexity.rgb_to_hsl
+Candidate tools: Tools.convexity.rgb_to_hsl, Tools.convexity.hsl_to_rgb, Tools.convexity.convert_hsl, Tools.convexity.rgb_to_hsv
+Tool description: Convexity is an Color-convertor API that offers endpoints for converting between different color representations, including RGB, HSL, and CMYK
+Converts  rgb color code to hsl color code
+Category: Tools"
+Change this orange RGB value into another color format.,enriched,2,Tools.convexity.rgb_to_hsl,0.5190564393997192,0.48094356060028076,"User query: Can you convert the RGB color code (255, 128, 0) to HSL color code to see if the user likes bold and striking colors?
+Tool name: Tools.convexity.rgb_to_hsl
+Candidate tools: Tools.convexity.rgb_to_hsl, Tools.convexity.hsl_to_rgb, Tools.convexity.convert_hsl, Tools.convexity.rgb_to_hsv
+Tool description: Convexity is an Color-convertor API that offers endpoints for converting between different color representations, including RGB, HSL, and CMYK
+Converts  rgb color code to hsl color code
+Category: Tools"
+Change this orange RGB value into another color format.,enriched,3,Tools.convexity.rgb_to_hsl,0.5360835194587708,0.46391648054122925,"User query: What is the HSL color code for the RGB color code (102, 204, 255)? I want to determine if the user prefers bright and vibrant colors.
+Tool name: Tools.convexity.rgb_to_hsl
+Candidate tools: Tools.convexity.rgb_to_hsl, Tools.convexity.hsl_to_rgb, Tools.convexity.convert_hsl, Tools.convexity.hsl_to_hsv
+Tool description: Convexity is an Color-convertor API that offers endpoints for converting between different color representations, including RGB, HSL, and CMYK
+Converts  rgb color code to hsl color code
+Category: Tools"
+Change this orange RGB value into another color format.,enriched,4,Tools.convexity.hsl_to_hex,0.5390473008155823,0.4609526991844177,"User query: I'm designing a logo for a new company and I need to convert a specific HSL color code (s: 75, h: 150, l: 35) to a hex code. Can you help me do this quickly and easily so I can finalize the design?
+Tool name: Tools.convexity.hsl_to_hex
+Candidate tools: Tools.convexity.hsl_to_hex, Tools.convexity.hex_to_hsl, Tools.convexity.hsv_to_hex, Tools.convexity.convert_hsl
+Tool description: Convexity is an Color-convertor API that offers endpoints for converting between different color representations, including RGB, HSL, and CMYK
+Converts  hsl color code to hex color code
+Category: Tools"
+Change this orange RGB value into another color format.,enriched,5,Tools.convexity.hsl_to_hex,0.5459357500076294,0.4540642499923706,"User query: I'm creating a digital painting and I want to ensure that the colors I'm using are consistent with the brand's style guide. Can you help me convert the HSL color code (s: 60, h: 255, l: 40) to a hex code so I can accurately represent the brand's colors?
+Tool name: Tools.convexity.hsl_to_hex
+Candidate tools: Tools.convexity.hex_to_hsl, Tools.convexity.hsl_to_hex, Tools.convexity.hsv_to_hex, Tools.convexity.hex_to_hsv
+Tool description: Convexity is an Color-convertor API that offers endpoints for converting between different color representations, including RGB, HSL, and CMYK
+Converts  hsl color code to hex color code
+Category: Tools"
+Change this orange RGB value into another color format.,simple,1,Tools.convexity.rgb_to_hsl,0.47202712297439575,0.5279728770256042,"Can you convert the RGB color code (231, 176, 135) to HSL color code to understand the user's preference for warm or cool colors?"
+Change this orange RGB value into another color format.,simple,2,Tools.convexity.rgb_to_hsl,0.4888796806335449,0.5111203193664551,"Can you convert the RGB color code (255, 128, 0) to HSL color code to see if the user likes bold and striking colors?"
+Change this orange RGB value into another color format.,simple,3,Tools.convexity.hsl_to_hex,0.5066418647766113,0.49335813522338867,"I'm creating a digital painting and I want to ensure that the colors I'm using are consistent with the brand's style guide. Can you help me convert the HSL color code (s: 60, h: 255, l: 40) to a hex code so I can accurately represent the brand's colors?"
+Change this orange RGB value into another color format.,simple,4,Tools.convexity.hsl_to_hex,0.5173007845878601,0.4826992154121399,"I'm designing a logo for a new company and I need to convert a specific HSL color code (s: 75, h: 150, l: 35) to a hex code. Can you help me do this quickly and easily so I can finalize the design?"
+Change this orange RGB value into another color format.,simple,5,Tools.convexity.hsl_to_hex,0.5226253271102905,0.4773746728897095,"I'm working on a new art piece and I need to match the color of the sky to a brand's palette. Can you convert the HSL color code (s: 85, h: 200, l: 60) to a hex code so I can find the perfect match?"
+Find a site result for non-PDF NDA documents updated recently.,enriched,1,Data.real_time_web_search.search,0.37520551681518555,0.6247944831848145,"User query: Identify non-PDF documents containing the term ""NDA"" that are not from YouTube and have been updated in the last month, with a limit of 50 results, and analyze their content to assess any potential risks to our business
+Tool name: Data.real_time_web_search.search
+Candidate tools: Video_Images.web_capture.generate_pdf, Other.pragmavantapi.file_content_type, Other.flow_study.getcodeplaygroundlink, Data.real_time_web_search.search
+Tool description: Ultra-Fast, Scalable, and Simple real-time web searches and Google SERP at an unbeatable price.
+Get real-time organic search results from across the web. Supports all Google Advanced Search operators such (e.g. inurl:, site:, intitle:, etc).
+Category: Data"
+Find a site result for non-PDF NDA documents updated recently.,enriched,2,Data.real_time_web_search.search,0.5218533277511597,0.47814667224884033,"User query: filetype:pdf intitle:brand+reputation
+Tool name: Data.real_time_web_search.search
+Candidate tools: Business_Software.print_your_own_labels_and_stickers.print_on_dynamically_generated_label_templates, Other.pragmavantapi.file_content_type, Business_Software.print_your_own_labels_and_stickers.print_on_label_templates_or_plain_paper, Data.real_time_web_search.search
+Tool description: Ultra-Fast, Scalable, and Simple real-time web searches and Google SERP at an unbeatable price.
+Get real-time organic search results from across the web. Supports all Google Advanced Search operators such (e.g. inurl:, site:, intitle:, etc).
+Category: Data"
+Find a site result for non-PDF NDA documents updated recently.,enriched,3,Data.real_time_web_search.search,0.5804134607315063,0.41958653926849365,"User query: ""filetype:pdf"" ""online store -ronaldo"" limit:100
+""filetype"" ""online store -ronaldo"" limit:100
+""filetype"" ""online store -ronaldo""
+Tool name: Data.real_time_web_search.search
+Candidate tools: Other.odam.build, Data.filepursuit.pursuit, Other.jak_api.brawl_stars, Data.real_time_web_search.search
+Tool description: Ultra-Fast, Scalable, and Simple real-time web searches and Google SERP at an unbeatable price.
+Get real-time organic search results from across the web. Supports all Google Advanced Search operators such (e.g. inurl:, site:, intitle:, etc).
+Category: Data"
+Find a site result for non-PDF NDA documents updated recently.,enriched,4,Data.powerbi.getnews,0.6412278413772583,0.3587721586227417,"User query: I need to retrieve the latest news related to data visualization techniques for a business intelligence project. Can you please provide me with the relevant news articles from the Power BI news feed, starting from the second page?
+Tool name: Data.powerbi.getnews
+Candidate tools: Data.power_bi_smartable.getnews, Data.powerbi.getnewsbytopic, Data.powerbi.getnews, Data.power_bi_smartable.getnewsletters
+Tool description: The Power BI API offers the Microsoft Power BI news, learning resources, events, samples and other information.
+Get Power BI news.
+Category: Data"
+Find a site result for non-PDF NDA documents updated recently.,enriched,5,Gaming.bet7k_aviator_api.bet7k_aviator_latest,0.6612971425056458,0.33870285749435425,"User query: I'm working on a campaign to increase user engagement on our social media platforms, and I believe that sharing the latest Aviator game results will help drive interest and excitement. Can you provide me with the latest result, along with a brief summary of the previous three results, to help me create engaging content?
+Tool name: Gaming.bet7k_aviator_api.bet7k_aviator_latest
+Candidate tools: Gaming.bet7k_aviator_api.bet7k_aviator_latest, Gaming.estrelabet_aviator_api.estrelabet_aviator_latest, Gaming.aposta_ganha_aviator_api.apostaganha_aviator_latest, Entertainment.steam.app_detail
+Tool description: This endpoint allows you to retrieve the latest results of the Aviator game on the BET7K ( bet7k.com ) platform. 
+You can access the array containing the most recent results of the Aviator game. 
+
+Each element of the array represents the numerical value of the result obtained in the game, with the first element being the most recent and the last being the oldest. 
+
+This endpoint can be integrated into other applications to provide up-to-date information on the results of the Aviator game on B...
+Will retrieve the latest results from Aviator at BET7K.
+
+- The first result is the most recent
+- The last result is the oldest
+Category: Gaming"
+Find a site result for non-PDF NDA documents updated recently.,simple,1,Data.real_time_web_search.search,0.2705351710319519,0.7294648289680481,"Identify non-PDF documents containing the term ""NDA"" that are not from YouTube and have been updated in the last month, with a limit of 50 results, and analyze their content to assess any potential risks to our business"
+Find a site result for non-PDF NDA documents updated recently.,simple,2,Data.real_time_web_search.search,0.5864720344543457,0.4135279655456543,filetype:pdf intitle:brand+reputation
+Find a site result for non-PDF NDA documents updated recently.,simple,3,Data.powerbi.getnews,0.6717787981033325,0.3282212018966675,"I need to retrieve the latest news related to data visualization techniques for a business intelligence project. Can you please provide me with the relevant news articles from the Power BI news feed, starting from the second page?"
+Find a site result for non-PDF NDA documents updated recently.,simple,4,Location.get_ip_address_and_basic_info.ip_address,0.6847257018089294,0.31527429819107056,I'd like to get the IP address and geolocation data for the device that accessed our confidential document from 203.0.113.45 at 10
+Find a site result for non-PDF NDA documents updated recently.,simple,5,Data.powerbi.getnews,0.6864362955093384,0.3135637044906616,"I'm working on a presentation about the latest trends in business intelligence, and I'd like to include some news articles from the Power BI news feed. Can you please provide me with a list of news articles related to business intelligence, starting from the third page?"
+Find creators with a similar sound for a collaboration.,enriched,1,Music.musiclinkssapi.search_by_query,0.46000415086746216,0.5399958491325378,"User query: I'm looking for similar artists to collaborate with in the electronic music genre. Can you search for artists with a similar sound to mine? with q=""Electronic"" and type=""artist""
+Tool name: Music.musiclinkssapi.search_by_query
+Candidate tools: Music.shazam.shazam_songs_list_similarities, Music.shazam.search, Music.shazam.songs_get_related_artist, Music.musiclinkssapi.search_by_query
+Tool description: Music Links is an API that aims to find a given track, album or artist in many music platforms.
+Given a **query** and **type** of element, this returns details about *tracks*, *albums* and *artists*.
+Category: Music"
+Find creators with a similar sound for a collaboration.,enriched,2,Music.musiclinkssapi.search_by_query,0.48106878995895386,0.5189312100410461,"User query: I'm looking for experimental rock artists who might be interested in collaborating on a project with me. Can you search for artists with a similar sound and style to mine? q=Experimental rock&type=artist
+Tool name: Music.musiclinkssapi.search_by_query
+Candidate tools: Music.shazam.search, Data.theclique.search, Entertainment.deezer.search, Music.musiclinkssapi.search_by_query
+Tool description: Music Links is an API that aims to find a given track, album or artist in many music platforms.
+Given a **query** and **type** of element, this returns details about *tracks*, *albums* and *artists*.
+Category: Music"
+Find creators with a similar sound for a collaboration.,enriched,3,Music.soundcloud_scraper.search_for_playlists,0.6211872100830078,0.3788127899169922,"User query: I need to download some electronic music tracks by Ludovico for my next project. Can you search for playlists containing his electronic tracks and return the first 100 results, starting from the 10th result?
+Tool name: Music.soundcloud_scraper.search_for_playlists
+Candidate tools: Music.spotify_v2.get_user_playlists, Music.spotify.playlist_tracks, Music.spotify_v3.playlist_tracks, Music.soundcloud_scraper.search_for_playlists
+Tool description: An all-in-one SoundCloud scraper/downloader. Scrapes albums, playlists, profiles. Downloads uncut high-quality audios and lyrics.
+This endpoint searches for SoundCloud playlists with optional filters. Pagination scraping is supported.
+Category: Music"
+Find creators with a similar sound for a collaboration.,enriched,4,Music.soundcloud_scraper.list_user_popular_tracks,0.6293163895606995,0.37068361043930054,"User query: I'm interested in analyzing the audio features of the popular tracks from Atlantic Records UK's profile. Can you provide me with the URL of their popular tracks, so I can download them and import them into my DAW for analysis? (User https://soundcloud.com/atlantic-records-uk/tracks/popular?otted=1)
+Tool name: Music.soundcloud_scraper.list_user_popular_tracks
+Candidate tools: Music.spotify_scraper.download_track_on_soundcloud_3_4_quotas, Music.spotify_v2.audio_features, Music.soundcloud_scraper.download_lyrics_on_spotify_2_quotas, Music.soundcloud_scraper.list_user_popular_tracks
+Tool description: An all-in-one SoundCloud scraper/downloader. Scrapes albums, playlists, profiles. Downloads uncut high-quality audios and lyrics.
+This endpoint lists all popular tracks of a user.
+Category: Music"
+Find creators with a similar sound for a collaboration.,enriched,5,Music.soundcloud_scraper.list_playlist_album_tracks,0.6726000308990479,0.32739996910095215,"User query: I'm looking to download the high-quality audio tracks from Ed Sheeran's ""Tour Edition"" playlist on SoundCloud. Can you use the ""list_playlist_album_tracks"" API to fetch the tracks and return them in a format suitable for mastering and remixing?
+Tool name: Music.soundcloud_scraper.list_playlist_album_tracks
+Candidate tools: Music.soundcloud_scraper.list_playlist_album_tracks, Music.soundcloud_scraper.get_track_metadata_1_3_quotas, Music.soundcloud_scraper.get_playlist_album_metadata, Music.spotify_scraper.download_track_on_soundcloud_3_4_quotas
+Tool description: An all-in-one SoundCloud scraper/downloader. Scrapes albums, playlists, profiles. Downloads uncut high-quality audios and lyrics.
+This endpoint lists tracks of a playlist or album. Pagination scraping is supported.
+Category: Music"
+Find creators with a similar sound for a collaboration.,simple,1,Music.musiclinkssapi.search_by_query,0.35944873094558716,0.6405512690544128,"I'm looking for similar artists to collaborate with in the electronic music genre. Can you search for artists with a similar sound to mine? with q=""Electronic"" and type=""artist"""
+Find creators with a similar sound for a collaboration.,simple,2,Music.musiclinkssapi.search_by_query,0.3929288387298584,0.6070711612701416,I'm looking for experimental rock artists who might be interested in collaborating on a project with me. Can you search for artists with a similar sound and style to mine? q=Experimental rock&type=artist
+Find creators with a similar sound for a collaboration.,simple,3,Music.soundcloud_scraper.list_user_popular_tracks,0.6296080946922302,0.3703919053077698,"I'm interested in analyzing the audio features of the popular tracks from Atlantic Records UK's profile. Can you provide me with the URL of their popular tracks, so I can download them and import them into my DAW for analysis? (User https://soundcloud.com/atlantic-records-uk/tracks/popular?otted=1)"
+Find creators with a similar sound for a collaboration.,simple,4,Music.soundcloud_scraper.list_playlist_album_tracks,0.6482668519020081,0.35173314809799194,"I'm looking to download the high-quality audio tracks from Ed Sheeran's ""Tour Edition"" playlist on SoundCloud. Can you use the ""list_playlist_album_tracks"" API to fetch the tracks and return them in a format suitable for mastering and remixing?"
+Find creators with a similar sound for a collaboration.,simple,5,Music.soundcloud_scraper.search_for_playlists,0.6523113250732422,0.3476886749267578,"I need to download some electronic music tracks by Ludovico for my next project. Can you search for playlists containing his electronic tracks and return the first 100 results, starting from the 10th result?"
